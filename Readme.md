@@ -10,5 +10,7 @@
 
 # Troubleshooting
 Make sure that you have installed the requirements.
+
 If you are receiving an error, try setting `headless=False` in the code, so you can see exactly where the navigation fails.
+
 Parsing currently takes quite some time, so expect runtimes of up to 2-3 minutes per user (depending on the number of listings).
